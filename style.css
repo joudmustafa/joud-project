@@ -1,0 +1,74 @@
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: #f6f8fb;
+  margin: 0;
+  color: #222;
+}
+header {
+  background: #2985c1;
+  color: #fff;
+  padding: 2rem 1rem 1rem;
+  text-align: center;
+}
+main {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 1em;
+}
+section {
+  margin-bottom: 2.5em;
+}
+section h2 {
+  color: #326495;
+}
+img {
+  max-width: 100%;
+  box-shadow: 0 4px 18px rgba(60,60,94,0.12);
+  border-radius: 1em;
+  margin: 1em 0;
+}
+button {
+  background: #ffd600;
+  border: none;
+  border-radius: 0.6em;
+  padding: 0.6em 1.1em;
+  color: #275;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 2px 6px rgba(77,77,110,0.13);
+  transition: background 0.2s;
+}
+button:hover {
+  background: #ffa500;
+}
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 10;
+  left: 0; top: 0;
+  width: 100vw; height: 100vh;
+  background-color: rgba(60,60,60,0.35);
+}
+.modal-content {
+  background-color: #fff;
+  margin: 6% auto;
+  padding: 2em 1.2em 1.3em;
+  border-radius: 1.1em;
+  max-width: 420px;
+  position: relative;
+  box-shadow: 0 8px 36px rgba(47,40,41,0.11);
+}
+.close {
+  color: #e00;
+  font-size: 2em;
+  font-weight: bold;
+  position: absolute;
+  top: 8px;
+  right: 14px;
+  cursor: pointer;
+}
+footer {
+  text-align: center;
+  padding: 1.3em 0;
+  color: #489;
+}
